@@ -1,0 +1,7 @@
+# Old site generations (May 2026: English site, product and pricing pages) now point to the current homepage.
+/en            /    301
+/en/*          /    301
+/product       /    301
+/product.html  /    301
+/pricing       /#kontakt  301
+/pricing.html  /#kontakt  301

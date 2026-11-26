@@ -2,52 +2,35 @@
 
 Static HTML/CSS/JS website for Wolke AI, designed for Cloudflare Pages.
 
-## Current design direction
+## Current state (V5, 26 Nov 2026)
 
-This iteration moves away from the earlier dark template and toward a lighter, roomier B2B product-site feel:
+One Wolke principle shown on several entry cases, none of them the mandatory start:
+Wolke erkennt, was im Tagesgeschäft relevant wird, bereitet den nächsten Schritt vor
+und hält nach, was daraus geworden ist.
 
-- cream/off-white page background
-- large crisp headlines
-- clean numbered bubbles
-- app-colored cyan/yellow/mint shadows
-- operational dashboard mockup without fake customer logos
-- no external runtime CDN dependencies
-- bilingual German/English structure with German as default
-- German copy uses the formal Sie form; `/en/` is still on the V1 copy
-- German homepage is product-led (V3, August 2026): every capability is shown as a
-  Wolke product screen next to its explanation — integration network, order intake,
-  dispatch/route choice, return + invoice, Layer-2 signal cards, MHD item view.
-  All animation is CSS; the only JavaScript is the menu and the reveal observer.
-- restrained radii (buttons 10px, panels 16px), flat section labels instead of pills,
-  headline scale roughly 30% below V2 so the product UI dominates
-- system tiles carry text wordmarks until real logo files land — see
-  `assets/logos/README.md`; the invoice section can be swapped for a real recording,
-  see `assets/video/README.md`
-- copy alternatives live in `docs/homepage-v2-copy-options.md`
-- `python3 check.py` runs production acceptance checks (dead anchors, forbidden
-  strings, contact address, nav, required content)
-- `pricing.html` is reachable by direct URL but no longer linked from nav or footer
+- Homepage order: hero (three example situations) → principle and value → Vertrieb →
+  Ware & MHD (follow-through timeline) → Innendienst (order intake, phone as prototype)
+  → Lieferung & Retouren → Geschäftsführung (Erkennen → Entscheiden → Nachhalten) →
+  Anbindung → Über uns → Kontakt → FAQ
+- German only, formal Sie form; all example numbers are labelled as example data
+- No customer or integration claims; ERP names appear only on `/ki-grosshandel/`
+- All animation is CSS; the only JavaScript is the menu and the reveal observer
+- Founder photo: drop a square JPG at `assets/team/tanay-gaherwar-singh.jpg`;
+  until then the initials show
+- Old generations (`/en/`, `product.html`, `pricing.html`) were removed and are
+  redirected by `_redirects`
 
 ## Pages
 
-German is the default language. English lives under `/en/`.
-
 ```text
 /
-  index.html        German homepage
-  product.html      German product page
-  pricing.html      German pricing page
-  legal.html        German legal page
-  404.html          German 404
-  en/
-    index.html      English homepage
-    product.html    English product page
-    pricing.html    English pricing page
-    legal.html      English legal page
-    404.html        English 404
-  robots.txt
-  sitemap.xml       Includes hreflang alternates
-  site.webmanifest
+  index.html              Homepage
+  liefermanagement.html   Delivery, routes, returns
+  ki-grosshandel/         SEO/AEO guide
+  legal.html              Impressum, Datenschutz, Nutzungsbedingungen
+  404.html                404 (absolute links, served for any path)
+  _redirects              Cloudflare Pages redirects for removed pages
+  robots.txt, sitemap.xml, site.webmanifest
 ```
 
 ## Running locally
