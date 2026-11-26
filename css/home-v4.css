@@ -1449,11 +1449,11 @@
     place-items: center;
     aspect-ratio: 1;
     overflow: hidden;
-    border-radius: 16px;
+    border-radius: 50%;
     background: var(--navy);
 }
 .founder-photo > span { color: var(--cream); font-size: 2.1rem; font-weight: 900; letter-spacing: -.04em; }
-.founder-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.founder-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
 .founder-copy > p:not(.eyebrow):not(.lede):not(.founder-sign) { max-width: 62ch; color: var(--ink-soft); line-height: 1.65; }
 .founder-copy .lede { max-width: 62ch; }
 .founder-sign { margin: 22px 0 0; }
