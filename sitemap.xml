@@ -10,6 +10,12 @@
   </url>
   <!-- KI im Großhandel guide — primary SEO/AEO page -->
   <url>
+    <loc>https://wolke-ai.de/liefermanagement.html</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://wolke-ai.de/ki-grosshandel/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://wolke-ai.de/ki-grosshandel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://wolke-ai.de/ki-grosshandel/"/>
